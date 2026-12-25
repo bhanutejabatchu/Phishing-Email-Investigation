@@ -1,0 +1,5 @@
+IOC Type,IOC Value
+Sender Email,security@company-example.com
+Reply-To Email,attacker@malicious-example.com
+Suspicious Domain,login-security.example.invalid
+Suspicious URL,http://login-security.example.invalid/verify

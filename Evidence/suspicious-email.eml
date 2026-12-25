@@ -1,0 +1,17 @@
+From: IT Support <security@company-example.com>
+Reply-To: attacker@malicious-example.com
+To: employee@company-example.com
+Subject: Urgent: Your account will be suspended
+Date: Fri, 25 Dec 2026 10:30:00 +0530
+Authentication-Results: mail.company-example.com; spf=fail; dkim=fail; dmarc=fail
+Content-Type: text/plain
+
+Dear Employee,
+
+Your account will be suspended within 24 hours.
+
+Please verify your account immediately:
+
+http://login-security.example.invalid/verify
+
+IT Support Team
