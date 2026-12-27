@@ -1,55 +1,80 @@
+
 # Phishing Email Investigation
 
-## Project Overview
-A hands-on SOC Analyst L1 project investigating a
-simulated phishing email on Windows 11.
+A hands-on SOC Analyst L1 project investigating a simulated phishing email on Windows 11, focusing on email authentication, indicator extraction and incident documentation.
 
-## Objectives
-- Analyze suspicious email headers
-- Identify phishing indicators
-- Understand SPF, DKIM and DMARC
-- Extract and defang suspicious URLs
-- Document indicators of compromise (IOCs)
-- Perform MITRE ATT&CK mapping
-- Create an incident investigation report
+## Project Objectives
 
-## Tools Used
-- Windows PowerShell 5.1
+- Analyze suspicious email headers.
+- Investigate SPF, DKIM and DMARC results.
+- Identify phishing indicators.
+- Extract and defang suspicious URLs.
+- Document indicators of compromise (IOCs).
+- Map findings to MITRE ATT&CK.
+- Prepare an incident investigation report.
+
+## Tools and Technologies
+
+- Windows 11
+- PowerShell 5.1
 - Notepad
 - MITRE ATT&CK Framework
 - Git and GitHub
 
-## Key Findings
-- Sender and Reply-To domain mismatch
-- Simulated email authentication failures
-- Account suspension social engineering
-- Suspicious credential verification URL
-- Suspected credential-harvesting intent
+## Investigation Workflow
 
-## MITRE ATT&CK
-- Technique: T1566.002
-- Tactic: Initial Access
+1. Review the suspicious email content.
+2. Analyze sender and Reply-To addresses.
+3. Examine simulated email authentication results.
+4. Identify social engineering techniques.
+5. Extract and defang suspicious URLs.
+6. Document indicators and assess potential impact.
+7. Prepare the final incident report.
+
+## Key Findings
+
+- Sender and Reply-To domain mismatch.
+- Simulated email authentication failures.
+- Account suspension social engineering.
+- Suspicious credential verification URL.
+- Suspected credential-harvesting intent.
+
+## MITRE ATT&CK Mapping
+
+| Field | Mapping |
+|---|---|
+| Technique | T1566.002 – Spearphishing Link |
+| Tactic | Initial Access |
 
 ## Incident Assessment
-- Classification: Phishing
-- Severity: Medium (simulated)
-- Credential compromise: Not confirmed
+
+| Category | Assessment |
+|---|---|
+| Classification | Phishing |
+| Severity | Medium (simulated) |
+| Credential compromise | Not confirmed |
+| URL execution | Not performed |
 
 ## Project Structure
-- Evidence: Original simulated email and analysis
-- IOCs: Extracted and defanged indicators
-- Reports: Final incident investigation report
-- Screenshots: Investigation evidence
+
+- **Evidence:** Original simulated email and analysis.
+- **IOCs:** Extracted and defanged indicators.
+- **Reports:** Final incident investigation report.
+- **Screenshots:** Investigation evidence.
 
 ## Skills Demonstrated
-- Email security analysis
+
+- Email header analysis
 - Phishing detection
-- IOC extraction
+- IOC extraction and defanging
 - Threat investigation
 - Incident documentation
 - MITRE ATT&CK mapping
 
 ## Disclaimer
-This project uses synthetic phishing indicators and
-simulated authentication results. No malicious URL
-was accessed during the investigation.
+
+This project uses synthetic phishing indicators and simulated authentication results. No malicious URL was accessed during the investigation.
+
+## Author
+
+[GitHub Profile](https://github.com/bhanutejabatchu)
