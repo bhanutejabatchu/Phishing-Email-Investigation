@@ -39,6 +39,10 @@ A hands-on SOC Analyst L1 project investigating a simulated phishing email on Wi
 - Suspicious credential verification URL.
 - Suspected credential-harvesting intent.
 
+## Evidence and Findings
+
+The simulated message used an account-suspension theme and a suspicious verification link. The sender and Reply-To mismatch and simulated authentication failures support a phishing assessment. Indicators are synthetic and URLs are defanged to prevent accidental navigation.
+
 ## MITRE ATT&CK Mapping
 
 | Field | Mapping |
